@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alexandria — biblioteca livre em português</title>
+<meta name="description" content="Livros em domínio público reconstruídos e traduzidos para o português. Baixe grátis em EPUB, PDF e DOCX.">
+<meta property="og:title" content="Alexandria — biblioteca livre em português">
+<meta property="og:description" content="Livros em domínio público, agora verdadeiramente sob o domínio do público. Baixe grátis em EPUB, PDF e DOCX.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7f0e4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b130e" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#acervo">Pular para o acervo</a>
+
+<header class="cabecalho">
+  <div class="largura">
+    <p class="sobretitulo">Biblioteca livre</p>
+    <h1 class="marca">Alexandria</h1>
+    <p class="lema">Livros em domínio público reconstruídos com IA e traduzidos de seus idiomas originais para o português — agora verdadeiramente sob o domínio do público.</p>
+    <p class="contagem" id="contagem" aria-live="polite"></p>
+  </div>
+</header>
+
+<div class="barra" id="barra">
+  <div class="largura barra__dentro">
+    <label class="busca">
+      <span class="sr">Buscar no acervo</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="busca" type="search" placeholder="Buscar título, autor, tema…" autocomplete="off">
+      <kbd>/</kbd>
+    </label>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por autor"></div>
+  </div>
+</div>
+
+<main id="acervo" class="largura acervo" tabindex="-1">
+  <p class="carregando">Abrindo as estantes…</p>
+</main>
+
+<footer class="rodape">
+  <div class="largura rodape__dentro">
+    <div>
+      <h2>Qual formato baixar?</h2>
+      <dl class="formatos">
+        <dt>EPUB</dt><dd>Para celular, tablet e leitores digitais (Kobo, Kindle via <em>Enviar para Kindle</em>, Apple Livros, Google Play Livros). O texto se ajusta à tela.</dd>
+        <dt>PDF</dt><dd>Paginação fixa, boa para imprimir, citar a página ou ler no computador.</dd>
+        <dt>DOCX</dt><dd>O texto editável, para quem quiser revisar, adaptar ou reaproveitar.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Livre de verdade</h2>
+      <p>As obras originais estão em domínio público, e estas edições também: o acervo é distribuído sob a <a href="https://unlicense.org/">Unlicense</a>. Copie, imprima, distribua, venda, modifique — sem pedir licença.</p>
+      <p><a class="link-repo" href="https://github.com/ludoviciphilip/Alexandria">Ver o repositório no GitHub</a></p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="ficha" id="ficha" aria-labelledby="ficha-titulo">
+  <div class="ficha__corpo" id="ficha-corpo"></div>
+  <button class="ficha__fechar" type="button" data-fechar aria-label="Fechar">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

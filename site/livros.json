@@ -1,0 +1,148 @@
+{
+  "_leia-me": "Dados editoriais do catálogo. A chave é 'Pasta do autor/nome do arquivo sem extensão'. Todos os campos são opcionais: livros sem entrada aqui aparecem mesmo assim, com título e descrição tirados do EPUB. Use \"oculto\": true para esconder um livro do site.",
+
+  "_autores": {
+    "Clarence Lee Swartz": {"vida": "1868–1963"},
+    "G. K. Chesterton": {"vida": "1874–1936"},
+    "Hilaire Belloc": {"vida": "1870–1953"},
+    "John Maynard Keynes": {"vida": "1883–1946"},
+    "John R. Commons": {"vida": "1862–1945"},
+    "Kevin Carson": {"vida": "n. 1963"},
+    "Pierre-Joseph Proudhon": {"vida": "1809–1865"},
+    "William Batchelder Greene": {"vida": "1819–1878"}
+  },
+
+  "Clarence Lee Swartz/O_que_e_o_Mutualismo_Swartz": {
+    "titulo": "O que é o Mutualismo?",
+    "autor": "Clarence Lee Swartz",
+    "original": "What Is Mutualism?",
+    "ano": 1927,
+    "idioma_original": "inglês",
+    "temas": ["Mutualismo", "Crédito", "Propriedade"],
+    "descricao": "Exposição sistemática do mutualismo norte-americano, herdeiro de Proudhon, Greene e Tucker: crédito livre e banco mútuo, troca equitativa, propriedade fundada no uso e na ocupação, e a associação voluntária como alternativa tanto ao capitalismo de privilégio quanto ao socialismo de Estado."
+  },
+
+  "GK Cheserton/Generally Speaking - IMD (KDP)": {
+    "id": "generally-speaking",
+    "titulo": "Generally Speaking",
+    "autor": "G. K. Chesterton",
+    "ano": 1928,
+    "edicao": "Edição em inglês",
+    "temas": ["Ensaios", "Distributismo"],
+    "descricao": "Quarenta e dois ensaios publicados na Illustrated London News entre 1923 e 1927 — sobre propriedade, modernidade, imprensa, moral e o senso comum. Nova transcrição a partir da edição Dodd, Mead de 1929, com introdução e notas explicativas. Texto no original em inglês."
+  },
+  "GK Cheserton/Generally speaking (Chesterton, G. K. (Gilbert Keith) etc.)": {
+    "id": "generally-speaking"
+  },
+
+  "Hilaire Belloc/O Estado Servil (Hilaire Belloc)": {
+    "titulo": "O Estado Servil",
+    "autor": "Hilaire Belloc",
+    "original": "The Servile State",
+    "ano": 1912,
+    "idioma_original": "inglês",
+    "temas": ["Distributismo", "Propriedade", "Trabalho"],
+    "descricao": "A tese central do distributismo: o capitalismo, instável por natureza, não caminha para o socialismo, mas para um “Estado servil”, em que a massa sem propriedade troca a liberdade por uma segurança garantida em lei. A saída, para Belloc, é a redistribuição da propriedade."
+  },
+  "Hilaire Belloc/A Imprensa Livre (Hilaire Belloc)": {
+    "titulo": "A Imprensa Livre",
+    "autor": "Hilaire Belloc",
+    "original": "The Free Press",
+    "ano": 1918,
+    "idioma_original": "inglês",
+    "temas": ["Imprensa", "Distributismo"],
+    "descricao": "Ensaio sobre a concentração da grande imprensa nas mãos de poucos proprietários e anunciantes, e sobre o papel das pequenas publicações independentes como contrapeso — um diagnóstico que envelheceu notavelmente bem."
+  },
+  "Hilaire Belloc/Economia_para_Helena_Belloc": {
+    "titulo": "Economia para Helena",
+    "autor": "Hilaire Belloc",
+    "original": "Economics for Helen",
+    "ano": 1924,
+    "idioma_original": "inglês",
+    "temas": ["Economia", "Introdução", "Distributismo"],
+    "descricao": "Introdução didática à economia política, em forma de lições para uma jovem leitora: riqueza, produção, troca, renda da terra, juro e lucro, e as instituições de propriedade que decidem quem fica com o quê."
+  },
+  "Hilaire Belloc/Ensaio_sobre_a_Restauracao_da_Propriedade_Belloc": {
+    "titulo": "Ensaio sobre a Restauração da Propriedade",
+    "autor": "Hilaire Belloc",
+    "original": "An Essay on the Restoration of Property",
+    "ano": 1936,
+    "idioma_original": "inglês",
+    "temas": ["Distributismo", "Propriedade"],
+    "descricao": "O programa prático do distributismo: como reconstituir a pequena propriedade numa sociedade já concentrada — tributação diferencial contra os grandes, proteção ao pequeno comércio e à lavoura, guildas e crédito cooperativo."
+  },
+
+  "John Maynard Keynes/A Teoria Geral do Emprego, do Juro e da Moeda (John Maynard Keynes)": {
+    "titulo": "A Teoria Geral do Emprego, do Juro e da Moeda",
+    "autor": "John Maynard Keynes",
+    "original": "The General Theory of Employment, Interest and Money",
+    "ano": 1936,
+    "idioma_original": "inglês",
+    "temas": ["Economia", "Macroeconomia", "Moeda"],
+    "descricao": "A obra que fundou a macroeconomia moderna: demanda efetiva, propensão a consumir, multiplicador, preferência pela liquidez e a possibilidade de um desemprego involuntário que o mercado, sozinho, não corrige."
+  },
+
+  "John R. Commons/Economia Institucional (John R. Commons)": {
+    "titulo": "Economia Institucional",
+    "subtitulo": "Seu lugar na economia política",
+    "autor": "John R. Commons",
+    "original": "Institutional Economics: Its Place in Political Economy",
+    "ano": 1934,
+    "idioma_original": "inglês",
+    "temas": ["Economia", "Instituições", "Direito"],
+    "descricao": "A síntese de Commons: a economia vista a partir das transações, e não das mercadorias — a ação coletiva, os costumes e as decisões judiciais que controlam, liberam e ampliam a ação individual. Um clássico do institucionalismo norte-americano."
+  },
+
+  "Kevin Carson/Estudos em Economia Política Mutualista (Kevin Carson)": {
+    "titulo": "Estudos em Economia Política Mutualista",
+    "autor": "Kevin Carson",
+    "original": "Studies in Mutualist Political Economy",
+    "ano": 2004,
+    "idioma_original": "inglês",
+    "temas": ["Mutualismo", "Valor", "História do capitalismo"],
+    "descricao": "Reformula a teoria do valor-trabalho em chave subjetivista e mutualista, e reconta a história do capitalismo como um sistema sustentado por privilégios concedidos pelo Estado — terra, dinheiro, patentes e tarifas."
+  },
+
+  "Pierre-Joseph Proudhon/O que é a Propriedade - Pesquisas sobre o princípio do direito e do governo - Pierre-Joseph Proudhon": {
+    "titulo": "O que é a Propriedade?",
+    "subtitulo": "Pesquisas sobre o princípio do direito e do governo",
+    "autor": "Pierre-Joseph Proudhon",
+    "original": "Qu’est-ce que la propriété ?",
+    "ano": 1840,
+    "idioma_original": "francês",
+    "temas": ["Mutualismo", "Propriedade", "Direito"],
+    "descricao": "O livro do “a propriedade é um roubo”: uma crítica do direito de propriedade como fonte de renda sem trabalho — o direito de aubaine — e uma defesa da posse, fundada no uso, como base de uma sociedade de iguais."
+  },
+  "Pierre-Joseph Proudhon/Sistema das Contradições Econômicas ou Filosofia da Miséria (Tomo 01) - Pierre-Joseph Proudhon": {
+    "titulo": "Sistema das Contradições Econômicas ou Filosofia da Miséria",
+    "subtitulo": "Tomo I",
+    "autor": "Pierre-Joseph Proudhon",
+    "original": "Système des contradictions économiques, ou Philosophie de la misère",
+    "ano": 1846,
+    "idioma_original": "francês",
+    "serie": "Filosofia da Miséria",
+    "temas": ["Mutualismo", "Economia"],
+    "descricao": "As categorias da economia política — valor, divisão do trabalho, máquinas, concorrência, monopólio, imposto — expostas como antinomias, cada uma criando o mal que pretende curar. A obra a que Marx respondeu com a Miséria da Filosofia."
+  },
+  "Pierre-Joseph Proudhon/Sistema das Contradições Econômicas ou Filosofia da Miséria (Tomo 02) - Pierre-Joseph Proudhon": {
+    "titulo": "Sistema das Contradições Econômicas ou Filosofia da Miséria",
+    "subtitulo": "Tomo II",
+    "autor": "Pierre-Joseph Proudhon",
+    "original": "Système des contradictions économiques, ou Philosophie de la misère",
+    "ano": 1846,
+    "idioma_original": "francês",
+    "serie": "Filosofia da Miséria",
+    "temas": ["Mutualismo", "Economia"],
+    "descricao": "Capítulos IX a XIV: a continuação do sistema, da balança comercial e do crédito à propriedade, à comunidade e à população. Tradução direta do francês."
+  },
+
+  "William Batchelder Greene/Atividade Bancária Mútua (Mutual Banking) - Greene": {
+    "titulo": "Atividade Bancária Mútua",
+    "autor": "William Batchelder Greene",
+    "original": "Mutual Banking",
+    "ano": 1850,
+    "idioma_original": "inglês",
+    "temas": ["Mutualismo", "Crédito", "Moeda"],
+    "descricao": "A proposta de um banco mútuo em que os próprios membros emitem moeda lastreada em suas propriedades, a juro próximo do custo — o texto fundador da teoria mutualista do crédito livre."
+  }
+}
