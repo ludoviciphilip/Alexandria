@@ -35,6 +35,16 @@
     "id": "generally-speaking"
   },
 
+  "GK Cheserton/The Resurrection of Rome - IMD": {
+    "id": "resurrection-of-rome",
+    "titulo": "The Resurrection of Rome",
+    "autor": "G. K. Chesterton",
+    "ano": 1930,
+    "edicao": "Edição em inglês",
+    "temas": ["Roma", "Papado", "História", "Fascismo"],
+    "descricao": "O livro de Chesterton sobre Roma, escrito depois da viagem de 1929, meses após o Tratado de Latrão: a história de uma cidade que morreu e ressuscitou mais vezes que qualquer outra, das estátuas e da querela iconoclasta ao papado medieval, ao Renascimento e à Itália de Mussolini. Nova transcrição da primeira edição de Londres (Hodder & Stoughton, 1930), com a dedicatória e os dois apêndices ausentes da edição americana, introdução e 142 notas explicativas. Texto no original em inglês."
+  },
+
   "Hilaire Belloc/O Estado Servil (Hilaire Belloc)": {
     "titulo": "O Estado Servil",
     "autor": "Hilaire Belloc",
