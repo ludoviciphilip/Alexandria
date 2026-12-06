@@ -22,7 +22,7 @@
     "descricao": "Exposição sistemática do mutualismo norte-americano, herdeiro de Proudhon, Greene e Tucker: crédito livre e banco mútuo, troca equitativa, propriedade fundada no uso e na ocupação, e a associação voluntária como alternativa tanto ao capitalismo de privilégio quanto ao socialismo de Estado."
   },
 
-  "G. K. Chesterton/Generally Speaking - IMD (KDP)": {
+  "G. K. Chesterton/Generally Speaking - IMD": {
     "id": "generally-speaking",
     "titulo": "Generally Speaking",
     "autor": "G. K. Chesterton",
@@ -30,9 +30,6 @@
     "edicao": "Edição em inglês",
     "temas": ["Ensaios", "Distributismo"],
     "descricao": "Quarenta e dois ensaios publicados na Illustrated London News entre 1923 e 1927 — sobre propriedade, modernidade, imprensa, moral e o senso comum. Nova transcrição a partir da edição Dodd, Mead de 1929, com introdução e notas explicativas. Texto no original em inglês."
-  },
-  "G. K. Chesterton/Generally speaking (Chesterton, G. K. (Gilbert Keith) etc.)": {
-    "id": "generally-speaking"
   },
 
   "G. K. Chesterton/The Resurrection of Rome - IMD": {
@@ -144,6 +141,17 @@
     "serie": "Filosofia da Miséria",
     "temas": ["Mutualismo", "Economia"],
     "descricao": "Capítulos IX a XIV: a continuação do sistema, da balança comercial e do crédito à propriedade, à comunidade e à população. Tradução direta do francês."
+  },
+  "Pierre-Joseph Proudhon/Ideia Geral da Revolução no Século XIX - IMD": {
+    "id": "ideia-geral-revolucao",
+    "titulo": "Ideia Geral da Revolução no Século XIX",
+    "subtitulo": "Edição integral, com introdução e notas",
+    "autor": "Pierre-Joseph Proudhon",
+    "original": "Idée générale de la Révolution au XIXe siècle",
+    "ano": 1851,
+    "idioma_original": "francês",
+    "temas": ["Mutualismo", "Anarquismo", "Federalismo"],
+    "descricao": "Escrito na prisão e publicado meses antes do golpe de 1851, o programa mais completo de Proudhon: o contrato no lugar do governo, a organização econômica no lugar da centralização política — crédito barato, o arrendatário que se torna dono da terra, companhias operárias para as ferrovias e as minas. Tradução integral da primeira edição (Garnier, 1851), com introdução e notas do tradutor."
   },
 
   "William Batchelder Greene/Atividade Bancária Mútua (Mutual Banking) - Greene": {
