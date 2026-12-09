@@ -154,6 +154,18 @@
     "descricao": "Escrito na prisão e publicado meses antes do golpe de 1851, o programa mais completo de Proudhon: o contrato no lugar do governo, a organização econômica no lugar da centralização política — crédito barato, o arrendatário que se torna dono da terra, companhias operárias para as ferrovias e as minas. Tradução integral da primeira edição (Garnier, 1851), com introdução e notas do tradutor."
   },
 
+  "Pierre-Joseph Proudhon/Do Princípio Federativo - IMD": {
+    "id": "principio-federativo",
+    "titulo": "Do Princípio Federativo",
+    "subtitulo": "e da necessidade de reconstituir o partido da Revolução",
+    "autor": "Pierre-Joseph Proudhon",
+    "original": "Du principe fédératif et de la nécessité de reconstituer le parti de la Révolution",
+    "ano": 1863,
+    "idioma_original": "francês",
+    "temas": ["Federalismo", "Mutualismo", "Anarquismo"],
+    "descricao": "O testamento político de Proudhon, escrito contra a unificação centralizadora da Itália: a federação como contrato real e revogável entre comunas, províncias e Estados, completada por uma federação agrícola-industrial. Tradução integral da primeira edição (Dentu, 1863), incluindo a Segunda e a Terceira Partes, com introdução e notas do tradutor."
+  },
+
   "William Batchelder Greene/Atividade Bancária Mútua (Mutual Banking) - Greene": {
     "titulo": "Atividade Bancária Mútua",
     "autor": "William Batchelder Greene",
