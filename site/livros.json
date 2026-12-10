@@ -5,6 +5,7 @@
     "Clarence Lee Swartz": {"vida": "1868–1963"},
     "G. K. Chesterton": {"vida": "1874–1936"},
     "Hilaire Belloc": {"vida": "1870–1953"},
+    "Immanuel Kant": {"vida": "1724–1804"},
     "John Maynard Keynes": {"vida": "1883–1946"},
     "John R. Commons": {"vida": "1862–1945"},
     "Kevin Carson": {"vida": "n. 1963"},
@@ -77,6 +78,18 @@
     "idioma_original": "inglês",
     "temas": ["Distributismo", "Propriedade"],
     "descricao": "O programa prático do distributismo: como reconstituir a pequena propriedade numa sociedade já concentrada — tributação diferencial contra os grandes, proteção ao pequeno comércio e à lavoura, guildas e crédito cooperativo."
+  },
+
+  "Immanuel Kant/À Paz Perpétua e outros escritos políticos - IMD": {
+    "id": "kant-paz-perpetua",
+    "titulo": "À Paz Perpétua",
+    "subtitulo": "e outros escritos políticos",
+    "autor": "Immanuel Kant",
+    "original": "Zum ewigen Frieden; Idee zu einer allgemeinen Geschichte in weltbürgerlicher Absicht; Beantwortung der Frage: Was ist Aufklärung?",
+    "ano": 1795,
+    "idioma_original": "alemão",
+    "temas": ["Federalismo", "Filosofia política", "Esclarecimento"],
+    "descricao": "Os três escritos políticos de Kant: as nove proposições da Ideia de uma história universal com um propósito cosmopolita (1784), a resposta à pergunta O que é Esclarecimento? (1784) e À paz perpétua (1795/1796), com seus artigos para uma federação de Estados livres. Tradução integral do alemão, com introdução, notas e a paginação da edição da Academia (AA VIII)."
   },
 
   "John Maynard Keynes/A Teoria Geral do Emprego, do Juro e da Moeda (John Maynard Keynes)": {
