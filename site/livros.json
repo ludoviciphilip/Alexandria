@@ -80,6 +80,17 @@
     "descricao": "O programa prático do distributismo: como reconstituir a pequena propriedade numa sociedade já concentrada — tributação diferencial contra os grandes, proteção ao pequeno comércio e à lavoura, guildas e crédito cooperativo."
   },
 
+  "Immanuel Kant/Crítica da Razão Prática - IMD": {
+    "id": "kant-kpv",
+    "titulo": "Crítica da Razão Prática",
+    "autor": "Immanuel Kant",
+    "original": "Kritik der praktischen Vernunft",
+    "ano": 1788,
+    "idioma_original": "alemão",
+    "temas": ["Ética", "Filosofia moral", "Esclarecimento"],
+    "descricao": "A segunda das três Críticas: pode a razão pura, por si só, determinar a vontade? A lei fundamental da razão pura prática, o fato da razão, a autonomia, o respeito pela lei moral, o sumo bem e os postulados da liberdade, da imortalidade e de Deus — até a Conclusão sobre «o céu estrelado sobre mim e a lei moral em mim». Tradução integral do alemão, com apresentação, notas e a paginação da edição da Academia (AA V)."
+  },
+
   "Immanuel Kant/À Paz Perpétua e outros escritos políticos - IMD": {
     "id": "kant-paz-perpetua",
     "titulo": "À Paz Perpétua",
